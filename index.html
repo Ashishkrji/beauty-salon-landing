@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bliss Beauty Salon | Premium Beauty & Spa Services</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-flower1 me-2"></i>Bliss Beauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#why-us">Why Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-pink btn-sm px-4" href="#contact">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6 text-white">
+                    <h1 class="display-3 fw-bold mb-4">Enhance Your Natural Beauty</h1>
+                    <p class="lead mb-4">Experience luxury beauty treatments in our tranquil sanctuary. Where relaxation meets rejuvenation for your ultimate wellness journey.</p>
+                    <div class="d-flex flex-column flex-lg-row gap-3">
+                        <button class="btn btn-light btn-lg px-4 py-2" onclick="scrollToSection('contact')">Book an Appointment</button>
+                        <button class="btn btn-outline-light btn-lg px-4 py-2" onclick="scrollToSection('services')">Our Services</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1596340297801-ee36d7922f08?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Beauty Salon" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1596340297429-8057530a6a4f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="About Us" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">Our Story</h2>
+                    <p class="lead">At Bliss Beauty Salon, we believe in enhancing your natural beauty through personalized care and premium services.</p>
+                    <p>Founded in 2010, our boutique salon combines traditional techniques with modern innovations to deliver exceptional results. Our certified beauticians are passionate about helping you look and feel your best.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Premium Quality Products</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Certified Professionals</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Personalized Services</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-2"></i>
+                                <span>Tranquil Environment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Our Services</h2>
+                <p class="lead">Indulge in our premium beauty and wellness treatments</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm service-card">
+                        <div class="service-img" style="height: 200px; background: url('https://images.unsplash.com/photo-1560066984-138dadb4c5ee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80') center/cover;"></div>
+                        <div class="card-body p-4 text-center">
+                            <h4 class="card-title">Hair Styling</h4>
+                            <p class="card-text">Professional cuts, coloring, and styling services tailored to your unique features and lifestyle.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm service-card">
+                        <div class="service-img" style="height: 200px; background: url('https://images.unsplash.com/photo-1600857062241-98c0a9ed8f5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80') center/cover;"></div>
+                        <div class="card-body p-4 text-center">
+                            <h4 class="card-title">Facials</h4>
+                            <p class="card-text">Rejuvenating facials customized to your skin type using premium skincare products and techniques.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm service-card">
+                        <div class="service-img" style="height: 200px; background: url('https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80') center/cover;"></div>
+                        <div class="card-body p-4 text-center">
+                            <h4 class="card-title">Makeup</h4>
+                            <p class="card-text">Flawless makeup application for special occasions or everyday elegance with premium cosmetics.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm service-card">
+                        <div class="service-img" style="height: 200px; background: url('https://images.unsplash.com/photo-1610051043856-7682b4797ba7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80') center/cover;"></div>
+                        <div class="card-body p-4 text-center">
+                            <h4 class="card-title">Waxing</h4>
+                            <p class="card-text">Professional waxing services for a smooth, flawless finish using gentle, high-quality waxes.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm service-card">
+                        <div class="service-img" style="height: 200px; background: url('https://images.unsplash.com/photo-1600857062530-2ab19576a6a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80') center/cover;"></div>
+                        <div class="card-body p-4 text-center">
+                            <h4 class="card-title">Manicure & Pedicure</h4>
+                            <p class="card-text">Luxurious nail care treatments with premium polishes and nourishing treatments for hands and feet.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm service-card">
+                        <div class="service-img" style="height: 200px; background: url('https://images.unsplash.com/photo-1591369822091-6bf3c06b63d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80') center/cover;"></div>
+                        <div class="card-body p-4 text-center">
+                            <h4 class="card-title">Spa Treatments</h4>
+                            <p class="card-text">Relaxing full-body treatments including massages, body wraps, and detoxifying therapies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Our Gallery</h2>
+                <p class="lead">A glimpse into our serene environment and beautiful transformations</p>
+            </div>
+            
+            <div class="row g-3">
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1596340297801-ee36d7922f08?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Salon Interior" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c5ee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Hair Salon" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1600857062241-98c0a9ed8f5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Facial Treatment" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1610051043856-7682b4797ba7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Nail Art" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Makeup Artist" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1591369822091-6bf3c06b63d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Spa Treatment" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Client Transformation" class="img-fluid gallery-img">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="gallery-item rounded overflow-hidden shadow">
+                        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Beauty Products" class="img-fluid gallery-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Why Choose Us</h2>
+                <p class="lead">Experience the difference with our premium services and commitment to excellence</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 text-center h-100 why-us-card">
+                        <div class="card-body p-4">
+                            <div class="icon-wrapper mx-auto mb-4">
+                                <i class="bi bi-person-check fs-1 text-pink"></i>
+                            </div>
+                            <h5 class="card-title">Certified Beauticians</h5>
+                            <p class="card-text">Our team consists of certified professionals with years of experience and continuous training.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 text-center h-100 why-us-card">
+                        <div class="card-body p-4">
+                            <div class="icon-wrapper mx-auto mb-4">
+                                <i class="bi bi-stars fs-1 text-pink"></i>
+                            </div>
+                            <h5 class="card-title">Premium Products</h5>
+                            <p class="card-text">We use only high-quality, professional-grade products that are safe and effective.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 text-center h-100 why-us-card">
+                        <div class="card-body p-4">
+                            <div class="icon-wrapper mx-auto mb-4">
+                                <i class="bi bi-flower2 fs-1 text-pink"></i>
+                            </div>
+                            <h5 class="card-title">Relaxing Atmosphere</h5>
+                            <p class="card-text">Our serene environment is designed to help you unwind and escape from daily stress.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 text-center h-100 why-us-card">
+                        <div class="card-body p-4">
+                            <div class="icon-wrapper mx-auto mb-4">
+                                <i class="bi bi-shield-check fs-1 text-pink"></i>
+                            </div>
+                            <h5 class="card-title">Hygiene Standards</h5>
+                            <p class="card-text">We maintain the highest cleanliness standards for your safety and peace of mind.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Client Testimonials</h2>
+                <p class="lead">Hear what our valued clients have to say about their experience</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 testimonial-card">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                            </div>
+                            <p class="card-text">"The facial treatment I received at Bliss Beauty was absolutely transformative. My skin has never looked better, and the relaxing atmosphere made it a truly rejuvenating experience. I'm already booked for my next appointment!"</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle me-3" width="50" height="50" alt="Client">
+                                <div>
+                                    <h6 class="mb-0">Sophia Johnson</h6>
+                                    <small class="text-muted">Regular Client</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 testimonial-card">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                            </div>
+                            <p class="card-text">"As someone who's tried many salons, I can confidently say that Bliss Beauty stands out. The attention to detail, quality of service, and genuine care from the staff make every visit special. My hair has never looked more beautiful!"</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle me-3" width="50" height="50" alt="Client">
+                                <div>
+                                    <h6 class="mb-0">Emma Rodriguez</h6>
+                                    <small class="text-muted">Premium Member</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 testimonial-card">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-half text-warning"></i>
+                            </div>
+                            <p class="card-text">"The mani-pedi package here is pure bliss! The therapist's skill and the quality of products used exceeded my expectations. My nails look salon-fresh weeks later. This place has become my sanctuary for self-care."</p>
+                            <div class="d-flex align-items-center">
+                                <img src="https://randomuser.me/api/portraits/women/32.jpg" class="rounded-circle me-3" width="50" height="50" alt="Client">
+                                <div>
+                                    <h6 class="mb-0">Olivia Chen</h6>
+                                    <small class="text-muted">First-time Visitor</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="display-5 fw-bold mb-4">Visit Our Salon</h2>
+                    <p class="lead mb-4">We'd love to welcome you to our tranquil space. Schedule your appointment today.</p>
+                    
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-geo-alt fs-4 text-pink"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Location</h5>
+                                    <p>123 Beauty Avenue, Suite 200<br>Wellness District, WD 56789</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-telephone fs-4 text-pink"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Phone</h5>
+                                    <p>(555) 987-6543</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-envelope fs-4 text-pink"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Email</h5>
+                                    <p>info@blissbeauty.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="bi bi-clock fs-4 text-pink"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Hours</h5>
+                                    <p>Monday-Friday: 9am-7pm<br>Saturday: 9am-6pm<br>Sunday: 10am-5pm</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Google Map -->
+                    <div class="mt-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184133404672!2d-73.987574524525!3d40.758028871388!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1628712345678!5m2!1sen!2sus" width="100%" height="250" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Book an Appointment</h3>
+                            <form id="contactForm">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="service" class="form-label">Service Interested In</label>
+                                    <select class="form-select" id="service" required>
+                                        <option value="">Select a service</option>
+                                        <option value="hair">Hair Styling</option>
+                                        <option value="facial">Facials</option>
+                                        <option value="makeup">Makeup</option>
+                                        <option value="waxing">Waxing</option>
+                                        <option value="nails">Manicure & Pedicure</option>
+                                        <option value="spa">Spa Treatments</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Special Requests</label>
+                                    <textarea class="form-control" id="message" rows="3"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-pink w-100">Book Appointment</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-flower1 me-2"></i>Bliss Beauty Salon
+                    </h5>
+                    <p>Your sanctuary for beauty, wellness, and relaxation. Experience the perfect blend of luxury treatments and personalized care.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-pinterest fs-4"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-decoration-none text-white">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-decoration-none text-white">About</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none text-white">Services</a></li>
+                        <li class="mb-2"><a href="#gallery" class="text-decoration-none text-white">Gallery</a></li>
+                        <li class="mb-2"><a href="#testimonials" class="text-decoration-none text-white">Testimonials</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-decoration-none text-white">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="fw-bold mb-3">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Hair Styling</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Facials</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Makeup</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Waxing</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Manicure & Pedicure</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Spa Treatments</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Newsletter</h5>
+                    <p>Subscribe to receive beauty tips, special offers, and wellness advice.</p>
+                    <form id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                            <button class="btn btn-pink" type="submit">Join</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2025 Bliss Beauty Salon. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="#" class="text-decoration-none text-white">Privacy Policy</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-decoration-none text-white">Terms of Service</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-decoration-none text-white">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
